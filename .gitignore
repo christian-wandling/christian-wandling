@@ -1,0 +1,7 @@
+.scratch/
+.scrub
+.env
+.env.*
+!.env.example
+CLAUDE.local.md
+.*.local.json
